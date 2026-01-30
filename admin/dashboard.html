@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clinic Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2>Care<span>Plus</span></h2>
+            <nav>
+                <a class="active"><i class="fas fa-calendar-check"></i> Appointments</a>
+                <a><i class="fas fa-user-md"></i> Doctors</a>
+                <a><i class="fas fa-cog"></i> Settings</a>
+                <a class="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main">
+            <h1>Appointments</h1>
+
+            <p>***This is the Demo Data and Payment Data will be vissible on Live Projects and In live system, slots
+                sync with database and prevent double booking.”***</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Phone</th>
+                        <th>Date</th>
+                        <th>Service</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="appointmentList">
+                    <!-- JS injects data -->
+                </tbody>
+            </table>
+        </main>
+
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
